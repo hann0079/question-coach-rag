@@ -1,0 +1,8 @@
+[
+  {"question": "변수가 뭐예요?",                                  "expected_level": 1},
+  {"question": "리스트는 어떻게 만들어요?",                          "expected_level": 3},
+  {"question": "while 반복문은 왜 조건이 참일 때만 도나요?",          "expected_level": 2},
+  {"question": "조건문이랑 반복문은 어떻게 다른가요?",                "expected_level": 4},
+  {"question": "같은 문제를 반복문으로 풀 때랑 함수로 풀 때 중 뭐가 더 좋아요?", "expected_level": 5},
+  {"question": "정렬을 더 빠르게 하는 새로운 방법을 직접 설계할 수 있을까요?",   "expected_level": 6}
+]

@@ -1,0 +1,7 @@
+langgraph
+langchain
+langchain-ollama
+langchain-community
+langchain-chroma
+langchain-text-splitters
+chromadb
